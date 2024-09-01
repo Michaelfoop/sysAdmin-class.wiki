@@ -8,7 +8,7 @@ In this lab, I learned how to set up the LAN and WAN in the fw01 workstation, wh
 
 "tracert": traces a specific adress
 
-|"ping": pings a specific address|
+|"ping": pings a specific address||
 
 |"ipconfig": checks the config of the computer|
 
