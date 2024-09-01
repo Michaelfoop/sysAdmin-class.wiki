@@ -6,4 +6,9 @@ In this lab, I learned how to set up the LAN and WAN in the fw01 workstation, wh
 
 **Commands**
 
+"tracert": traces a specific adress
+"ping": pings a specific address
+"ipconfig": checks the config of the computer
+
+
 "tracert -h 3 champlain.edu" : traces champlain.edu with a maximum of 3 hops
