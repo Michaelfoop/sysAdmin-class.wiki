@@ -16,5 +16,5 @@ In this lab, I learned how to set up the LAN and WAN in the fw01 workstation, wh
 
 
 | Commands | thibgs |
-|-|--------|
+|-|-|
 | red   | yellow ifolisnglinsklgn|
