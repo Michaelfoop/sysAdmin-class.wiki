@@ -5,6 +5,6 @@ In this lab, I learned how to set up the LAN and WAN in the fw01 workstation, wh
 
 |Commands||
 |-|-|
-|tracert|Traces a specific address|
-|ping|Pings a specific address|
+|tracert|determines the route to a specific destination by sending packets|
+|ping|Tests connectivity and status of a network by pinging a specific address|
 |ipconfig|checks the configurations of the computer|
