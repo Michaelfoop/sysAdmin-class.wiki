@@ -15,6 +15,6 @@ In this lab, I learned how to set up the LAN and WAN in the fw01 workstation, wh
 "tracert -h 3 champlain.edu" : traces champlain.edu with a maximum of 3 hops
 
 
-|Commands|thibgs|
+|Commands||
 |-|-|
 | red   | yellow ifolisnglinsklgn|
