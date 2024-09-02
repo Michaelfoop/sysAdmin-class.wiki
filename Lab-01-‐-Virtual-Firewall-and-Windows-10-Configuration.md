@@ -17,4 +17,6 @@ In this lab, I learned how to set up the LAN and WAN in the fw01 workstation, wh
 
 |Commands||
 |-|-|
-| red   | yellow ifolisnglinsklgn|
+|tracert|Traces a specific address|
+|ping|Pings a specific address|
+|ipconfig|checks the configurations of the computer|
