@@ -1,7 +1,15 @@
 # Lab Summary
 
-In this lab, I set up the AD workstation and set up a domain. I set up the IP configurations for the AD workstation and then installed ADDS through the server manager. After that, I added a DNS record and a Reverse DNS, and then added 2 new domain user accounts. Next, I went onto the WKS workstation and changed the DNS server to 10.0.5.5, which is the AD workstation. After, I joined WKS workstation to the new domain
+Setting up the ad02 workstation - Setting up the ad02 workstation and the domain, setting the IP config, installing ADDS role through the server manager
+
+Adding to the ad02 workstation - Adding the DNS and reverse DNS records and 2 new domain user accounts
+
+Setting up the wks01 workstation - Changing the preferred DNS server to the ad02 workstation's IP address, joining the wks01 workstation to the new domain
 ****
+
+# Setting up the ad02 workstation
+
+I spent the first part of the lab setting up my ad02 workstation. I went into the 
 
 ****
 | Commands | |
