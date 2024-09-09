@@ -13,7 +13,7 @@ I spent the first part of the lab setting up my ad02 workstation. I went into th
 
 # Adding to the ad02 workstation
 
-Once I finished setting up the domain, I opened the DNS manager from Server Manager context menu. I went to the michael.local folder and added a "New Host". I called this new host "fw01-michael". I then went to the Reverse Lookup Zone folder and added a "New Zone" and set its IP to "10.0.5.". After adding those, I went into the "AD DS" menu on Server Manager and went into "Active Directory Users and Computers"
+Once I finished setting up the domain, I opened the DNS manager from Server Manager context menu. I went to the michael.local folder and added a "New Host". I called this new host "fw01-michael". I then went to the Reverse Lookup Zone folder and added a "New Zone" and set its IP to "10.0.5.". After adding those, I went into the "AD DS" menu on Server Manager and went into "Active Directory Users and Computers". In the Domain's user folder, I added 2 new users. The first one was "michael.mehl-adm" and the second was "michael.mehl" the adm user was the domain administrator user and the second one was a non-privileged account. 
 
 ****
 | Commands | |
