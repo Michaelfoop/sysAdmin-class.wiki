@@ -15,7 +15,9 @@ Before powering on fw01, I sent into the settings of the workstation and changed
 
 # Setting up the wks01 Workstation
 
-Before opening the wks01 workstation, I went into its settings and set the network adapter to the LAN. After powering it on, I went into the PC properties to change the hostname of the computer to "wks01-michael". I then opened the IPv4 properties and set the IP address, Subnet Mask, Gateway, and preferred DNS server. Once I was connected to fw01 through wks01, I opened chrome and typed in the 
+Before opening the wks01 workstation, I went into its settings and set the network adapter to the LAN. After powering it on, I went into the PC properties to change the hostname of the computer to "wks01-michael". I then opened the IPv4 properties and set the IP address, Subnet Mask, Gateway, and preferred DNS server. Once I was connected to fw01 through wks01, I opened chrome and typed in the fw01 LAN IP address, which brought me to the pfSense login page, and logged in using the default password found on the syllabus. I then set up the system wizard, setting the hostname, domain, Primary and secondary DNS's. After that, I was connected to the internet.
+
+And then I got the deliverables done
 
 ****
 
