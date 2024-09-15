@@ -26,9 +26,10 @@ Once I finished setting up dhcp01, I went to do the deliverables alongside the r
 |/usr| Contains user-related programs and data |
 
 
-
 | Commands | |
 |-|-|
-|nslookup| Looks up both the server and the ip address of a specific address|
-|whoami| shows the name of the workstation|
-|hostname| displays the host name portion of a computer's full name|
+|cd| Changes the directory |
+|mkdir| creates directories|
+|cat| Displays file contents ("cat /etc/passwd")|
+|useradd| makes a new user account|
+|grep| searches for specific words or files ("cat /etc/passwd | grep michael")|
