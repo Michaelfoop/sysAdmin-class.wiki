@@ -32,4 +32,10 @@ Once I finished setting up dhcp01, I went to do the deliverables alongside the r
 |mkdir| creates directories|
 |cat| Displays file contents ("cat /etc/passwd")|
 |useradd| makes a new user account|
-|grep| searches for specific words or files ("cat /etc/passwd | grep michael")|
+|nmtui| Brings you to the network settings menu|
+|sudo|Allows you to run a single command as the superuser|
+|sudo -i| makes you the superuser by opening a new interactive login shell with all the priviliges|
+|man| Displays all the info about specific commands or functions|
+|grep| Searches for specific words or files|
+
+"cat /etc/passwd | grep michael" would be used to search for the word "michael" in the /etc/passwd directory area
