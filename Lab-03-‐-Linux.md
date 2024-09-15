@@ -8,7 +8,7 @@
 
 # Setting up the dhcp01 workstation
 
-The first part of this lab was spent setting up the dhcp01 workstation. I set the network adapter to the LAN and powered it on. After, I typed in the "nmtui" command to open the network settings. I navigated to the the only network that was there and went to the IPv4 header. After switching it from automatic to manual, I set all the configs. The IP address was **10.0.5.3/24**, the gateway was **10.0.5.2**
+The first part of this lab was spent setting up the dhcp01 workstation. I set the network adapter to the LAN and powered it on. After, I typed in the "nmtui" command to open the network settings. I navigated to the the only network that was there and went to the IPv4 header. After switching it from automatic to manual, I set all the configs. The IP address was **10.0.5.3/24**, the gateway was **10.0.5.2**, the DNS was **10.0.5.5**, 
 
 # Adding to the ad02 workstation
 
