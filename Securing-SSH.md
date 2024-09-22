@@ -1,5 +1,11 @@
 # Summary
 
+changed directory to /etc
+
+used command "sudo nano /etc/ssh/sshd_config"
+
+changed PermitRootLogin to "no"
+
 ****
 
 # Commands
