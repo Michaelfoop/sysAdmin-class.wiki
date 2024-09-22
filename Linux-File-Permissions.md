@@ -1,6 +1,6 @@
 # Summary
 
-This lab taught me how to edit users and directories in Linux
+**This lab taught me how to edit users and directories in Linux**
 
 I made 3 new users, fred, bob, and Alice with the "useradd" command, and also made 2 groups, marketing and management, with the "mkdir" command. 
 
