@@ -24,3 +24,4 @@ After doing that, I made a new GPO in the SYS255/computers OU and called it Disa
 
 # Prep for Next Week Assessment
 
+My plan for the assessment next week is to go through all of the labs I have and also the githubs to study
