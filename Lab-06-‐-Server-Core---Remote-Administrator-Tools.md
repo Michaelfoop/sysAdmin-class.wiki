@@ -18,6 +18,8 @@ After starting up AD02, I went into server manager and added a new feature calle
 
 After all of that I researched how to create a group policy to map the S:\ drive to the *\\FS01\Sales* share for all users in the *Sales-Users* group and got that deliverable done too
 
+****
+
 |Commands||
 |-|-|
 |netsh advfirewall firewall set rule group=”Remote File Server Resource Manager Management” new enable=yes|This command opens the firewall for managing (it was used on the FS01 server)|
