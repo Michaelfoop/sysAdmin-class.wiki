@@ -38,7 +38,7 @@ Select "New Scope"
 Name: name it whatever i don't really care
 
 
-Start IP address: **10.0.5.150**
+Start IP address: **10.0.5.150**                                                                                  
 End IP address: **10.0.5.175**
 Length: **24**
 Subnet Mask: **255.255.255.0**
