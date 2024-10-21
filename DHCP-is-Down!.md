@@ -7,7 +7,7 @@ User workstation is unable to login to the domain.  Alice, the CIO, is very conc
 Alice wants the DHCP deployed now on the Windows Member Server, and it needs to work exactly the same way as the old DHCP server.
 
 **In this lab, we have to reconfigure our workstations to make the FS01 server be the provider of our DHCP**
--
+
 ****
 Starting with adding new roles and features through the *Add New Roles and Features* tab on **Manage** in Server Manager (You will need to do this two times)
 
