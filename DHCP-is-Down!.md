@@ -47,7 +47,7 @@ Configure these DHCP options now
 
 Router (Default Gateway): **10.0.5.2**
 
-Domain Name: **firstname.local** (should already be set)
+Domain Name: **firstname.local** (should already be set)                                                       
 IP Address: **10.0.5.6** (should already be set)
 
 Skip the *WINS Servers* tab
