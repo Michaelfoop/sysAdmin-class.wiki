@@ -30,18 +30,14 @@ Click **DHCP Manager**
 
 **In DHCP Manager, you will need to add a new scope in the IPv4 section**
 
-
-Right Click **IPv4**
-
-Select "New Scope"
-
-Name: name it whatever i don't really care
-
+Right Click **IPv4**                                                                                            
+Select "New Scope"                                                                                              
+Name: name it whatever i don't really care                                                                      
 
 Start IP address: **10.0.5.150**                                                                                  
-End IP address: **10.0.5.175**
-Length: **24**
-Subnet Mask: **255.255.255.0**
+End IP address: **10.0.5.175**                                                                                 
+Length: **24**                                                                                                  
+Subnet Mask: **255.255.255.0**                                                                                 
 
 Skip the *Add Exclusions and Delay* section
 
