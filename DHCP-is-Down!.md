@@ -1,5 +1,5 @@
 **Lab**
--
+
 The DHCP server had a catastrophic failure, having been stolen from the server room!
 
 User workstation is unable to login to the domain.  Alice, the CIO, is very concerned and she needs it taken care of ASAP TODAY!!
