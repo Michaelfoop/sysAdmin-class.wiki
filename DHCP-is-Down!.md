@@ -27,29 +27,29 @@ Next, you need to go onto the new DHCP tab in Server Manager and right click on 
 Click **DHCP Manager**
 
 In DHCP Manager, you will need to add a new scope in the IPv4 section
-
+-
 Right Click **IPv4**
 Select "New Scope"
 Name: name it whatever i don't really care
-
+-
 Start IP address: **10.0.5.150**
 End IP address: **10.0.5.175**
 Length: **24**
 Subnet Mask: **255.255.255.0**
-
+-
 Skip the *Add Exclusions and Delay* section
-
+-
 Lease Duration: **1 Day**
-
+-
 Configure these DHCP options now
-
+-
 Router (Default Gateway): **10.0.5.2**
-
+-
 Domain Name: **firstname.local** (should already be set)
 IP Address: **10.0.5.6** (should already be set)
-
+-
 Skip the *WINS Servers* tab
-
+-
 Click "Yes, I want to activate the scope now"
 
 # End
